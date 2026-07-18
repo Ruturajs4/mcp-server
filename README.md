@@ -740,3 +740,4 @@ For support, please:
 ## 🚀 More Features Coming Soon
 
 Stay tuned for exciting updates! Have any suggestions? Please open an issue to discuss.
+1.2.29
